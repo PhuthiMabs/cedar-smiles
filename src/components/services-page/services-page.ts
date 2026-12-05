@@ -22,18 +22,16 @@ interface Assurance {
 export class ServicesPage {
   // TODO: edit to match the treatments Cedar Smiles actually offers.
   // Titles must match the service list in the Request Booking page.
-  services: Service[] = [
-
-
-{
+ services: Service[] = [
+    {
       title: 'General  Dentistry',
       text: 'Dental exam, cleanings, flouride treatment and fissure sealants ',
-      icon: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z M9 12l2 2 4-4',
+      icon: 'M7.5 3C5 3 3.5 5 3.5 7.5c0 2 .7 3.3 1.2 5.2.6 2.3.9 5.3 1.9 7.3.5 1 1.5 1.3 2 .2.7-1.6.9-4.2 1.7-5.3.3-.4.6-.6.9-.6s.6.2.9.6c.8 1.1 1 3.7 1.7 5.3.5 1.1 1.5.8 2-.2 1-2 1.3-5 1.9-7.3.5-1.9 1.2-3.2 1.2-5.2C20.5 5 19 3 16.5 3c-1.7 0-2.8.8-4.5.8S9.2 3 7.5 3z',
     },
     {
       title: 'Restorative Dentistry',
       text: 'Dental fillings, root canal treatment, crowns, bridges and dentures',
-      icon: 'M12 3v2 M12 19v2 M3 12h2 M19 12h2 M5.6 5.6l1.4 1.4 M17 17l1.4 1.4 M5.6 18.4L7 17 M17 7l1.4-1.4 M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
+      icon: 'M7.5 3C5 3 3.5 5 3.5 7.5c0 2 .7 3.3 1.2 5.2.6 2.3.9 5.3 1.9 7.3.5 1 1.5 1.3 2 .2.7-1.6.9-4.2 1.7-5.3.3-.4.6-.6.9-.6s.6.2.9.6c.8 1.1 1 3.7 1.7 5.3.5 1.1 1.5.8 2-.2 1-2 1.3-5 1.9-7.3.5-1.9 1.2-3.2 1.2-5.2C20.5 5 19 3 16.5 3c-1.7 0-2.8.8-4.5.8S9.2 3 7.5 3z M12 6.5v5 M9.5 9h5',
     },
     {
       title: 'Cosmetic & Aesthetic Dentistry',
@@ -43,35 +41,19 @@ export class ServicesPage {
     {
       title: 'Extractions',
       text: 'Normal and surgical (chair-side & theatre options available)',
-      icon: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M8 14s1.5 2 4 2 4-2 4-2 M9 9h.01 M15 9h.01',
+      icon: 'M7.5 3C5 3 3.5 5 3.5 7.5c0 2 .7 3.3 1.2 5.2.6 2.3.9 5.3 1.9 7.3.5 1 1.5 1.3 2 .2.7-1.6.9-4.2 1.7-5.3.3-.4.6-.6.9-.6s.6.2.9.6c.8 1.1 1 3.7 1.7 5.3.5 1.1 1.5.8 2-.2 1-2 1.3-5 1.9-7.3.5-1.9 1.2-3.2 1.2-5.2C20.5 5 19 3 16.5 3c-1.7 0-2.8.8-4.5.8S9.2 3 7.5 3z M10 6.5l4 4 M14 6.5l-4 4',
     },
     {
       title: 'Paediatric Dentistry',
       text: 'Dental exams, cleaning, flouride treatment, fillings, extractions and space maintainers (chair-side & theatre options available)',
-      icon: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2 M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M23 21v-2a4 4 0 0 0-3-3.87 M16 3.13a4 4 0 0 1 0 7.75',
+     icon: 'M9 12h.01 M15 12h.01 M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5 M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1',
     },
     {
       title: '  Orthodontics',
       text: 'Braces and clear aligners',
-      icon: 'M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z M12 9v4 M12 17h.01',
+     icon: 'M4 7h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z M2 12h20 M7 7v10 M12 7v10 M17 7v10',
+
     },
-
-  
-
-    {
-      title: 'Theatre Care',
-      text: 'Certain treatmeants under general anaesthesia for patients with anxiety, special needs and children.',
-      icon: 'M12 3v2 M12 19v2 M3 12h2 M19 12h2 M5.6 5.6l1.4 1.4 M17 17l1.4 1.4 M5.6 18.4L7 17 M17 7l1.4-1.4 M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
-    },
-   
-   
-    {
-      title: 'Emergency Dentistry',
-      text: 'Toothache or a dental injury? Contact us and we will help as soon as we can.',
-      icon: 'M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z M12 9v4 M12 17h.01',
-    },
-
-
   ];
 
   assurances: Assurance[] = [

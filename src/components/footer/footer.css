@@ -1,38 +1,43 @@
+/* Cedar Smiles brand colours */
 :host {
   display: block;
+  --cedar-green: #14b8a6;        /* teal-500: main brand green */
+  --cedar-green-dark: #0d9488;   /* teal-600: copyright bar */
+  --cedar-green-accent: #10b981; /* emerald-500: gradient accent */
+  --cedar-green-light: #f0fdfa;  /* teal-50: icon background */
+  --cedar-white: #ffffff;
 }
 
-/* Footer styling */
+/* White footer background */
 footer {
-  background-color: #ffffff;
-  color: #0f0f0f;
+  background-color: var(--cedar-white);
 }
 
-/* Section headings */
-footer h2 {
-  color: #2e7d32;
+/* Green gradient line at the top of the footer */
+footer > div:first-child {
+  background: linear-gradient(
+    to right,
+    var(--cedar-green),
+    var(--cedar-green-accent),
+    var(--cedar-green-dark)
+  );
 }
 
-/* Decorative lines */
-footer section > div {
-  background-color: #fdfffe;
+/* Green copyright bar at the bottom */
+footer > div:last-child {
+  background-color: var(--cedar-green-dark);
+  color: var(--cedar-white);
 }
 
-/* Footer links */
-footer a {
-  transition: color 0.3s ease;
+/* Social icon circles */
+footer a[aria-label*="Instagram"],
+footer a[aria-label*="TikTok"] {
+  background-color: var(--cedar-green-light);
+  color: var(--cedar-green-dark);
 }
 
-footer a:hover {
-  color: #0e5c35;
-}
-
-/* Contact details */
-footer section p {
-  line-height: 1.8;
-}
-
-/* Copyright section */
-footer .border-t {
-  border-color: #d1e5d3;
+footer a[aria-label*="Instagram"]:hover,
+footer a[aria-label*="TikTok"]:hover {
+  background-color: var(--cedar-green);
+  color: var(--cedar-white);
 }
