@@ -26,7 +26,7 @@ export class WhatsappService {
       `Name: ${data.fullName?.trim() || blank}`,
       `Phone: ${data.phone?.trim() || blank}`,
       `Patient type: ${data.patientType || blank}`,
-      `Service: ${data.service || blank}`,
+      `Service: ${data.service || blank}`, 
       `Preferred date: ${this.formatDate(data.date) || blank}`,
       `Preferred time: ${data.time || blank}`,
     ];
